@@ -7,7 +7,7 @@ Especialista na migração de arquiteturas legadas para soluções modernas base
 Sólido conhecimento em bancos de dados relacionais (SQL Server, PostgreSQL, MySQL, Oracle), NOSQL (Redis, MongoDb), modelagem e otimização de consultas, além de experiência em ambientes Linux, gestão de servidores e processos de deploy.
 
 ## **Tech Stack**
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,laravel,java,spring,dotnet,python,flask,ts,react,angular,nodejs,express,docker,mysql,postgresql,mongodb,linux,ubuntu,redhat,jenkins,github,gitlab,azure,aws)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,laravel,java,spring,cs,dotnet,python,flask,ts,react,angular,nodejs,express,docker,mysql,postgresql,mongodb,linux,ubuntu,redhat,jenkins,github,gitlab,azure,aws)](https://skillicons.dev)
 
 
 ## 🏢 **Experiência profissional**
